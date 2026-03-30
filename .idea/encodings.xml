@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/chineseoutput.txt" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/chineseoutput1.txt" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/chineseoutput2.txt" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/data_test.pkl" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/email_test_input.txt" charset="GB18030" />
+    <file url="file://$PROJECT_DIR$/normal/3" charset="GB18030" />
+  </component>
+</project>

@@ -1,0 +1,14 @@
+2025-11-09 17:42:56,516 - EmailProcessor - INFO - 开始邮件处理任务
+2025-11-09 17:42:56,516 - EmailProcessor - INFO - 正在连接服务器 pop.163.com:995
+2025-11-09 17:42:56,725 - EmailProcessor - INFO - 服务器欢迎信息: +OK POP3 ready
+2025-11-09 17:42:56,863 - EmailProcessor - INFO - 身份验证成功
+2025-11-09 17:42:56,914 - EmailProcessor - INFO - 邮箱中共有 1 封邮件
+2025-11-09 17:42:56,914 - EmailProcessor - INFO - 开始处理 1 封邮件...
+2025-11-09 17:42:56,914 - EmailProcessor - INFO - 正在处理第 1/1 封邮件...
+2025-11-09 17:42:57,069 - EmailProcessor - INFO - 邮件主题: 新设备登录提醒
+2025-11-09 17:42:57,069 - EmailProcessor - INFO - 发件人: =?UTF-8?B?572R5piT6YKu566x6LSm5Y+35a6J5YWo?= <safe@service.netease.com>
+2025-11-09 17:42:57,069 - EmailProcessor - INFO - 第 1 封邮件处理完成
+2025-11-09 17:42:57,069 - EmailProcessor - INFO - 邮件处理完成！成功处理 0/1 封邮件
+2025-11-09 17:42:57,112 - EmailProcessor - INFO - 已断开服务器连接
+2025-11-09 17:42:57,112 - EmailProcessor - INFO - 邮件处理任务完成
+2025-11-09 17:42:57,112 - EmailProcessor - INFO - 程序结束

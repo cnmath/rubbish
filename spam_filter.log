@@ -1,0 +1,36 @@
+2026-03-13 13:04:40,860 - __main__ - INFO - 模型加载成功！词汇表大小: 1001, 主题数: 8
+2026-03-13 13:04:40,873 - __main__ - INFO - 模型加载成功！词汇表大小: 1001, 主题数: 8
+2026-03-13 13:04:40,884 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.129.73.209:5000
+2026-03-13 13:04:40,885 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-13 13:04:47,126 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:04:47] "GET / HTTP/1.1" 200 -
+2026-03-13 13:04:47,175 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:04:47] "GET /model_status HTTP/1.1" 200 -
+2026-03-13 13:04:53,853 - __main__ - INFO - 批量检测 - 加载默认文件: email_test_input.txt, 行数: 64
+2026-03-13 13:04:53,910 - __main__ - INFO - 批量检测完成 - 总计: 64, 垃圾邮件: 0, 比例: 0.00%
+2026-03-13 13:04:53,911 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:04:53] "POST /batch_predict HTTP/1.1" 200 -
+2026-03-13 13:08:20,011 - __main__ - INFO - 模型加载成功！词汇表大小: 1001, 主题数: 8
+2026-03-13 13:08:20,024 - __main__ - INFO - 模型加载成功！词汇表大小: 1001, 主题数: 8
+2026-03-13 13:08:20,037 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.129.73.209:5000
+2026-03-13 13:08:20,037 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-13 13:08:24,465 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:08:24] "GET / HTTP/1.1" 200 -
+2026-03-13 13:08:24,513 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:08:24] "GET /model_status HTTP/1.1" 200 -
+2026-03-13 13:08:28,990 - __main__ - INFO - 批量检测 - 加载默认文件: email_test_input.txt, 行数: 64
+2026-03-13 13:08:29,046 - __main__ - INFO - 批量检测完成 - 总计: 64, 垃圾邮件: 0, 比例: 0.00%
+2026-03-13 13:08:29,046 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:08:29] "POST /batch_predict HTTP/1.1" 200 -
+2026-03-13 13:09:30,451 - __main__ - INFO - 模型加载成功！词汇表大小: 1001, 主题数: 8
+2026-03-13 13:09:30,470 - __main__ - INFO - 模型加载成功！词汇表大小: 1001, 主题数: 8
+2026-03-13 13:09:30,484 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.129.73.209:5000
+2026-03-13 13:09:30,484 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-03-13 13:09:34,063 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:09:34] "GET / HTTP/1.1" 200 -
+2026-03-13 13:09:34,114 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:09:34] "GET /model_status HTTP/1.1" 200 -
+2026-03-13 13:09:40,271 - __main__ - INFO - 批量检测 - 加载默认文件: email_test_input.txt, 行数: 64
+2026-03-13 13:09:40,325 - __main__ - INFO - 批量检测完成 - 总计: 64, 垃圾邮件: 0, 比例: 0.00%
+2026-03-13 13:09:40,325 - werkzeug - INFO - 10.129.73.209 - - [13/Mar/2026 13:09:40] "POST /batch_predict HTTP/1.1" 200 -
